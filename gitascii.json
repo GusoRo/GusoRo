@@ -2,144 +2,88 @@
   "username": "GusoRo",
   "widgets": [
     {
-      "widgetId": "winxp-bliss",
-      "name": "Winxp-bliss Widget",
+      "widgetId": "surveillance-header",
+      "name": "Surveillance-header Widget",
       "position": {
         "x": 10,
-        "y": 8
+        "y": 0
       },
       "size": {
         "width": 780,
-        "height": 1488
+        "height": 417
       },
-      "config": {},
+      "config": {
+        "accentColor": "#55ffff",
+        "customTitle": "Surveillance Header"
+      },
       "locked": false,
       "visible": true,
       "zIndex": 1,
-      "instanceId": "widget_1796946694154_0"
+      "instanceId": "widget_1796946772528_0"
     },
     {
-      "widgetId": "winxp-window",
-      "name": "Winxp-window Widget",
-      "position": {
-        "x": 0,
-        "y": 56
-      },
-      "size": {
-        "width": 728,
-        "height": 336
-      },
-      "config": {},
-      "locked": false,
-      "visible": true,
-      "zIndex": 2,
-      "instanceId": "widget_1796946694154_1"
-    },
-    {
-      "widgetId": "winxp-paint",
-      "name": "Winxp-paint Widget",
-      "position": {
-        "x": 0,
-        "y": 560
-      },
-      "size": {
-        "width": 752,
-        "height": 352
-      },
-      "config": {},
-      "locked": false,
-      "visible": true,
-      "zIndex": 3,
-      "instanceId": "widget_1796946694154_2"
-    },
-    {
-      "widgetId": "winxp-minesweeper",
-      "name": "Winxp-minesweeper Widget",
-      "position": {
-        "x": 272,
-        "y": 328
-      },
-      "size": {
-        "width": 528,
-        "height": 320
-      },
-      "config": {},
-      "locked": false,
-      "visible": true,
-      "zIndex": 4,
-      "instanceId": "widget_1796946694154_3"
-    },
-    {
-      "widgetId": "winxp-error-dialog",
-      "name": "Winxp-error-dialog Widget",
-      "position": {
-        "x": 278,
-        "y": 1048
-      },
-      "size": {
-        "width": 520,
-        "height": 210
-      },
-      "config": {},
-      "locked": false,
-      "visible": true,
-      "zIndex": 6,
-      "instanceId": "widget_1796946694154_4"
-    },
-    {
-      "widgetId": "winxp-media-player",
-      "name": "Winxp-media-player Widget",
-      "position": {
-        "x": 72,
-        "y": 792
-      },
-      "size": {
-        "width": 632,
-        "height": 296
-      },
-      "config": {},
-      "locked": false,
-      "visible": true,
-      "zIndex": 6,
-      "instanceId": "widget_1796946694154_5"
-    },
-    {
-      "widgetId": "winxp-system-properties",
-      "name": "Winxp-system-properties Widget",
-      "position": {
-        "x": 0,
-        "y": 1120
-      },
-      "size": {
-        "width": 704,
-        "height": 360
-      },
-      "config": {},
-      "locked": false,
-      "visible": true,
-      "zIndex": 7,
-      "instanceId": "widget_1796946694154_6"
-    },
-    {
-      "widgetId": "winxp-taskbar",
-      "name": "Winxp-taskbar Widget",
+      "widgetId": "surveillance-telemetry",
+      "name": "Surveillance-telemetry Widget",
       "position": {
         "x": 10,
-        "y": 1488
+        "y": 417
       },
       "size": {
         "width": 780,
-        "height": 48
+        "height": 420
       },
-      "config": {},
+      "config": {
+        "accentColor": "#55ffff",
+        "customTitle": "Terminal Telemetry"
+      },
       "locked": false,
       "visible": true,
-      "zIndex": 8,
-      "instanceId": "widget_1796946694154_7"
+      "zIndex": 2,
+      "instanceId": "widget_1796946772528_1"
+    },
+    {
+      "widgetId": "surveillance-feeds",
+      "name": "Surveillance-feeds Widget",
+      "position": {
+        "x": 10,
+        "y": 845
+      },
+      "size": {
+        "width": 780,
+        "height": 190
+      },
+      "config": {
+        "accentColor": "#55ffff",
+        "customTitle": "Surveillance Social Feeds"
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 3,
+      "instanceId": "widget_1796946772528_2"
+    },
+    {
+      "widgetId": "surveillance-loadout",
+      "name": "Surveillance-loadout Widget",
+      "position": {
+        "x": 10,
+        "y": 1051
+      },
+      "size": {
+        "width": 780,
+        "height": 200
+      },
+      "config": {
+        "accentColor": "#55ffff",
+        "customTitle": "Daily Loadout"
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 4,
+      "instanceId": "widget_1796946772528_3"
     }
   ],
   "globalStyles": {
-    "backgroundColor": "#0055ea",
+    "backgroundColor": "#050308",
     "textColor": "#e5e5e5",
     "accentColor": "#55ffff",
     "borderColor": "#1a1424",
@@ -147,12 +91,12 @@
     "borderRadius": 0,
     "padding": 24,
     "themeMode": "dark",
-    "templateStyle": "andreicsantana"
+    "templateStyle": "rugbedbugg"
   },
-  "templateId": "andreicsantana",
+  "templateId": "rugbedbugg",
   "profileSlug": "default",
   "metadata": {
-    "revision": "rev_1796946603947_1d8z1",
-    "updatedAt": "2026-12-10T23:50:07.043Z"
+    "revision": "rev_1796946686166_e6184",
+    "updatedAt": "2026-12-10T23:51:29.187Z"
   }
 }
