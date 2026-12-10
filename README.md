@@ -1,77 +1,80 @@
+<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:000000,100:a371f7&text=Gustavo%20Rodrigues&fontSize=60&fontColor=FFFFFF&animation=fadeIn&fontAlignY=40" width="100%"/>
+
+<p align="center">
+  <a href="https://komarev.com/ghpvc/?username=GusoRo">
+    <img src="https://komarev.com/ghpvc/?username=GusoRo&label=Profile%20views&color=00FFFF&style=flat-square" alt="GusoRo's profile views" />
+  </a>
+</p>
+
+<img src="https://user-images.githubusercontent.com/74038190/212750155-3ceddfbd-19d3-40a3-87af-8d329c8323c4.gif" alt="Banner" width="100%" />
+
+## 📊 GitHub Stats & Trophies
+<p align="center">
+  <a href="https://github.com/GusoRo">
+    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=GusoRo&cache_seconds=7200&layout=compact&theme=dark&border_radius=10" alt="GusoRo's GitHub Stats" />
+  </a>
+  <img src="https://streak-stats.demolab.com/?user=GusoRo&theme=dark&hide_border=true&cache_seconds=86400" alt="GusoRo's GitHub Streak" width="49%" />
+</p>
+<p align="center">
+  <img src="https://trophy.ryglcloud.net/?username=GusoRo&theme=dark&no-frame=true&no-bg=true&margin-w=4&cache_seconds=86400" alt="Gustavo Rodrigues's GitHub Trophies" />
+</p>
+<p align="center">
+  <img height="280em" src="https://github-readme-activity-graph.vercel.app/graph?username=GusoRo&theme=dark&radius=10" alt="GusoRo's Activity Graph" />
+</p>
+
+
+## 🛠️ Languages & Tools
+
+<h3 align="center">Programming Languages</h3>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="40" />
+
+</p>
+
+<h3 align="center">Frontend</h3>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="40" />
+
+</p>
+
+<h3 align="center">Backend</h3>
+<p align="center">
+  <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="Spring Boot" width="40" />
+
+</p>
+
+<h3 align="center">Database</h3>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="40" />
+
+</p>
+
+<h3 align="center">DevOps & Cloud</h3>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="40" />
+
+</p>
+
+<h3 align="center">Tools</h3>
+<p align="center">
+  <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="40" />
+  <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="40" />
+  <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" width="40" />
+  <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="40" />
+
+</p>
+
+<p align="center">
+  <a href="https://github.com/GusoRo">
+    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=GusoRo&langs_count=8&layout=compact&theme=dark&border_radius=10" alt="Top Languages" />
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/czl9707/gh-space-shooter/main/example.gif" alt="Space shooter contribution graph" />
+</p>
+
 <div align="center">
-
-```text
- ██████╗ ██╗   ██╗███████╗ ██████╗ ██████╗  ██████╗ 
-██╔════╝ ██║   ██║██╔════╝██╔═══██╗██╔══██╗██╔═══██╗
-██║  ███╗██║   ██║███████╗██║   ██║██████╔╝██║   ██║
-██║   ██║██║   ██║╚════██║██║   ██║██╔══██╗██║   ██║
-╚██████╔╝╚██████╔╝███████║╚██████╔╝██║  ██║╚██████╔╝
- ╚═════╝  ╚═════╝ ╚══════╝ ╚═════╝ ╚═╝  ╚═╝ ╚═════╝ 
-```
-
-### `[ SYSTEM_ONLINE // WAKE UP, NEO... ]`
-**`> root@gusoro:~# ./init_profile.sh`**
-
-[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=00FF41&center=true&vCenter=true&width=600&lines=Accessing+mainframe...;Gustavo+Rodrigues+da+Silva+%7C+IoT+%26+Dev;Desenvolvimento+de+Sistemas+%40+SENAI;Conectando+hardware+e+c%C3%B3digo...;Follow+the+white+rabbit.]
-
+  <img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" alt="Bottom Line" width="100%" />
 </div>
 
-```bash
-$ whoami
-> Gustavo Rodrigues da Silva (GusoRo)
-> Location: São Paulo, SP - Brazil [NODE_BR_SP]
-> Status: Seeking first opportunity in IoT & Systems Development
-> Traits: Organizado | Focado | Comunicativo | Team Player
-```
-
-### `// 0x01. SYSTEM_SPECS (Formação)`
-```yaml
-education:
-  - institution: "SENAI Suíço-Brasileira Paulo Ernesto Tolle"
-    course: "Técnico em Desenvolvimento de Sistemas"
-    status: "IN_PROGRESS [Cursando]"
-
-  - institution: "SENAI Vila Mariana - Conectividade"
-    course: "CAI: Eletricista Industrial"
-    status: "IN_PROGRESS [Cursando]"
-```
-
-### `// 0x02. LOADED_MODULES (Competências & Certificações)`
-```json
-{
-  "languages_and_tech": [
-    "Java (Oracle Fundamentals - 80h)",
-    "Lógica de Programação",
-    "IoT",
-    "Excel"
-  ],
-  "certifications": [
-    "Programação Oracle - Java Fundamentals (80h)",
-    "Competência Transversal - Lógica de Programação (14h)",
-    "Competência Transversal - Segurança no Trabalho (14h)",
-    "Ética na Inteligência Artificial (4h)",
-    "Fundamentos e Ações da Economia Circular (4h)",
-    "Excel Básico (20h)"
-  ],
-  "human_languages": {
-    "Portuguese": "Native",
-    "English": "Intermediate"
-  }
-}
-```
-
-### `// 0x03. NETWORK_TELEMETRY (GitHub Stats)`
-<div align="center">
-  <img height="160em" src="https://github-readme-stats.vercel.app/api?username=GusoRo&show_icons=true&title_color=00FF41&icon_color=00FF41&text_color=00FF41&bg_color=0D0208&border_color=003B00" />
-  <img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GusoRo&layout=compact&title_color=00FF41&text_color=00FF41&bg_color=0D0208&border_color=003B00" />
-</div>
-
-### `// 0x04. ESTABLISH_CONNECTION`
-<div align="center">
-
-[[https://img.shields.io/badge/LINKEDIN-000000?style=for-the-badge&logo=linkedin&logoColor=00FF41]](https://www.linkedin.com/in/gustavo-rodrigues-da-silva-88b9a12b3/)
-[[https://img.shields.io/badge/GMAIL-000000?style=for-the-badge&logo=gmail&logoColor=00FF41]](mailto:gustavo.aprendiz09@gmail.com)
-
-`[ CONNECTION_ENCRYPTED // END_OF_TRANSMISSION ]`
-
-</div>
