@@ -1,4 +1,5 @@
 {
+  "username": "GusoRo",
   "widgets": [
     {
       "widgetId": "winxp-bliss",
@@ -11,15 +12,11 @@
         "width": 780,
         "height": 1488
       },
-      "config": {
-        "animationType": "none",
-        "animationPreviewKey": 10,
-        "lockAspectRatio": false
-      },
+      "config": {},
       "locked": false,
       "visible": true,
       "zIndex": 1,
-      "instanceId": "widget_1796946247721_0"
+      "instanceId": "widget_1796946694154_0"
     },
     {
       "widgetId": "winxp-window",
@@ -36,7 +33,7 @@
       "locked": false,
       "visible": true,
       "zIndex": 2,
-      "instanceId": "widget_1796946247721_1"
+      "instanceId": "widget_1796946694154_1"
     },
     {
       "widgetId": "winxp-paint",
@@ -53,7 +50,7 @@
       "locked": false,
       "visible": true,
       "zIndex": 3,
-      "instanceId": "widget_1796946247721_2"
+      "instanceId": "widget_1796946694154_2"
     },
     {
       "widgetId": "winxp-minesweeper",
@@ -70,7 +67,7 @@
       "locked": false,
       "visible": true,
       "zIndex": 4,
-      "instanceId": "widget_1796946247721_3"
+      "instanceId": "widget_1796946694154_3"
     },
     {
       "widgetId": "winxp-error-dialog",
@@ -87,7 +84,7 @@
       "locked": false,
       "visible": true,
       "zIndex": 6,
-      "instanceId": "widget_1796946247721_4"
+      "instanceId": "widget_1796946694154_4"
     },
     {
       "widgetId": "winxp-media-player",
@@ -104,7 +101,7 @@
       "locked": false,
       "visible": true,
       "zIndex": 6,
-      "instanceId": "widget_1796946247721_5"
+      "instanceId": "widget_1796946694154_5"
     },
     {
       "widgetId": "winxp-system-properties",
@@ -121,7 +118,7 @@
       "locked": false,
       "visible": true,
       "zIndex": 7,
-      "instanceId": "widget_1796946247721_6"
+      "instanceId": "widget_1796946694154_6"
     },
     {
       "widgetId": "winxp-taskbar",
@@ -138,7 +135,7 @@
       "locked": false,
       "visible": true,
       "zIndex": 8,
-      "instanceId": "widget_1796946247721_7"
+      "instanceId": "widget_1796946694154_7"
     }
   ],
   "globalStyles": {
@@ -152,5 +149,10 @@
     "themeMode": "dark",
     "templateStyle": "andreicsantana"
   },
-  "templateId": "andreicsantana"
+  "templateId": "andreicsantana",
+  "profileSlug": "default",
+  "metadata": {
+    "revision": "rev_1796946603947_1d8z1",
+    "updatedAt": "2026-12-10T23:50:07.043Z"
+  }
 }
